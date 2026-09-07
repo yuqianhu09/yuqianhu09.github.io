@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-09-04'
+  last_updated: '2026-09-07'
 papers:
   k1G0E9AAAAAJ:0EnyYjriUFMC:
-    citations: 19
+    citations: 20
     title: 'Wi-MoID: Human and nonhuman motion discrimination using WiFi with edge computing'
     year: '2023'
   k1G0E9AAAAAJ:3fE2CSJIrl8C:
@@ -10,11 +10,11 @@ papers:
     title: WiFi-based robust human and non-human motion recognition with deep learning
     year: '2024'
   k1G0E9AAAAAJ:4DMP91E08xMC:
-    citations: 6
+    citations: 7
     title: 'Experience paper: Scaling wifi sensing to millions of commodity devices for ubiquitous home monitoring'
     year: '2025'
   k1G0E9AAAAAJ:4TOpqqG69KYC:
-    citations: 9
+    citations: 10
     title: 'SrcSense: Robust WiFi-based motion source recognition via signal-informed deep learning'
     year: '2024'
   k1G0E9AAAAAJ:5nxA0vEk-isC:
@@ -34,7 +34,7 @@ papers:
     title: 'Poster: Efficient Passive Tracking using Commodity WiFi with Single-Shot Training'
     year: '2025'
   k1G0E9AAAAAJ:9yKSN-GCB0IC:
-    citations: 132
+    citations: 133
     title: 'GaitWay: Monitoring and recognizing gait speed through the walls'
     year: '2020'
   k1G0E9AAAAAJ:IjCSPb-OGe4C:
@@ -62,7 +62,7 @@ papers:
     title: Wireless sensing using a foundation model
     year: '2025'
   k1G0E9AAAAAJ:Se3iqnhoufwC:
-    citations: 15
+    citations: 16
     title: Robust passive proximity detection using wi-fi
     year: '2022'
   k1G0E9AAAAAJ:Tyk-4Ss8FVUC:
@@ -114,7 +114,7 @@ papers:
     title: What you need is a good CSI
     year: '2024'
   k1G0E9AAAAAJ:aqlVkmm33-oC:
-    citations: 23
+    citations: 24
     title: 'CSI-Bench: A large-scale in-the-wild dataset for multi-task WiFi sensing'
     year: '2026'
   k1G0E9AAAAAJ:d1gkVwhDpl0C:
@@ -122,7 +122,7 @@ papers:
     title: 'mmKey: Universal Virtual Keyboard Using A Single Millimeter-Wave Radio'
     year: '2021'
   k1G0E9AAAAAJ:dhFuZR0502QC:
-    citations: 6
+    citations: 7
     title: 'AM-FM: A foundation model for ambient intelligence through WiFi'
     year: '2026'
   k1G0E9AAAAAJ:eQOLeE2rZwMC:
