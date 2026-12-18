@@ -1,0 +1,9 @@
+{%- comment -%}
+  Google Analytics 4 (single include for every layout).
+  - Emitted only in production builds (JEKYLL_ENV=production, used by the deploy workflow).
+  - The setup script loads gtag.js only on the production host and only after the visitor
+    accepts analytics in the consent banner; advertising features are disabled.
+{%- endcomment -%}
+{%- if site.enable_google_analytics and site.google_analytics and jekyll.environment == 'production' -%}
+  <script src="{{ '/assets/js/google-analytics-setup.js' | relative_url }}"></script>
+{%- endif -%}

@@ -1077,53 +1077,75 @@ a.hero__org {
 .page-v2 .post > article > .section__lede {
   margin-top: 0;
 }
-
 // ---------------------------------------------------------------------------
-// Visitor map (MapMyVisitors widget, home page)
+// Analytics consent banner and privacy page
 // ---------------------------------------------------------------------------
 
-.visitors {
-  margin: 3rem auto 0;
-  max-width: 300px;
-  text-align: center;
-
-  &[hidden] {
-    display: none;
-  }
-}
-
-.visitors__label {
-  font-family: $font-sans;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--yh-faint);
-  margin: 0 0 0.6rem;
-}
-
-.visitors__map {
-  width: 100%;
-  max-width: 300px;
+.consent-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1050;
+  max-width: 40rem;
   margin: 0 auto;
-  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--global-bg-color);
+  border: 1px solid var(--yh-rule);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+  font-size: 0.88rem;
+}
 
-  // The widget renders a fixed-width map; keep it within narrow viewports.
-  * {
-    max-width: 100%;
+.consent-banner__text {
+  flex: 1 1 18rem;
+  margin: 0;
+  color: var(--yh-muted);
+}
+
+.consent-banner__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.consent-banner__button {
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.35rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--yh-rule);
+  background: transparent;
+  color: var(--yh-text);
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--yh-accent);
+    color: var(--yh-accent);
   }
 }
 
-.visitors__map--placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 2 / 1;
-  border: 1px dashed var(--yh-rule);
-  border-radius: 6px;
-  font-size: 0.8rem;
-  color: var(--yh-faint);
-  padding: 1rem;
+.consent-banner__button--primary {
+  background: var(--yh-accent);
+  border-color: var(--yh-accent);
+  color: var(--global-bg-color);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--yh-accent-hover);
+    color: var(--global-bg-color);
+  }
+}
+
+.consent-status {
+  color: var(--yh-muted);
+  font-size: 0.92rem;
+  margin-bottom: 0.4rem;
 }
 
 // Subtle award label on a publication entry
