@@ -12,6 +12,19 @@
 %}
 {% assign parts = include.path | split: '.' %}
 {% assign ext = parts.last | downcase %}
+{% comment %}
+  Emit responsive WebP sources only when the WebP variants were actually generated
+  (jekyll-imagemagick registers them in site.static_files). Builds without ImageMagick,
+  such as GitHub's built-in Pages build, fall back to the original image.
+{% endcomment %}
+{% assign has_webp = false %}
+{% if site.imagemagick.enabled %}
+  {% assign webp_probe = img_path | append: '-' | append: site.imagemagick.widths.first | append: '.webp' %}
+  {% assign webp_match = site.static_files | where: 'path', webp_probe | first %}
+  {% if webp_match %}
+    {% assign has_webp = true %}
+  {% endif %}
+{% endif %}
 
 <figure
   {% if include.slot %}
@@ -24,7 +37,7 @@
       See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
       https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
     -->
-    {% if site.imagemagick.enabled %}
+    {% if has_webp %}
       {% unless include.avoid_scaling %}
         <source
           class="responsive-img-srcset"
