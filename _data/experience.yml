@@ -1,0 +1,30 @@
+# Professional experience (newest first).
+#   org / org_url   employer or institution (heading)
+#   when            period at the organization
+#   role            shown as "Current role: ..." when current: true
+# Only confirmed titles and years are listed. Paper-level results live in
+# _data/projects.yml; bullets here describe responsibilities and capabilities.
+- org: Origin Wireless AI
+  org_url: https://www.originwirelessai.com/
+  when: 2022 – Present
+  role: Principal Research Scientist
+  current: true
+  summary: Research and development of machine learning algorithms for intelligent sensing and perception.
+  points:
+    - "<strong>Robust sensing and perception.</strong> Algorithms for detecting human activity, motion and presence from ambient wireless signals, built to generalize across environments, users and hardware."
+    - "<strong>Sensor data quality.</strong> Methods for assessing whether sensor data are fit for downstream learning, from signal-level checks to application-level validation."
+    - "<strong>Time-series modeling and signal processing.</strong> Learning from noisy, high-rate multichannel sensor streams by combining physics-informed features with deep learning."
+    - "<strong>Real-world evaluation and deployment.</strong> Evaluating algorithms on commodity devices in real homes, addressing hardware heterogeneity, non-human motion and edge-compute constraints."
+    - "<strong>Collaborative research.</strong> Foundation models, large-scale benchmarks and multimodal learning for sensor data, published at NeurIPS 2025 and 2026."
+
+- org: University of Maryland, College Park
+  org_url: http://sig.umd.edu/
+  when: Ph.D. 2021
+  role: Ph.D. Research, Signal and Information Group
+  detail: Advisor Prof. K. J. Ray Liu · Dissertation <em>Wireless Sensing for Activity Monitoring and Detection</em>
+  points:
+    - "<strong>Fall detection.</strong> Environment-independent passive fall detection from WiFi signals, without retraining in new environments."
+    - "<strong>Proximity detection.</strong> Device-free passive proximity sensing with commodity WiFi."
+    - "<strong>Gait monitoring.</strong> Collaborative work on through-the-wall gait-speed monitoring with WiFi."
+    - "<strong>mmWave sensing.</strong> Virtual keyboard sensing with a single 60 GHz radio."
+    - "<strong>Physics-informed signal processing.</strong> Speed and acceleration estimated from wireless channel measurements as robust, environment-independent features."

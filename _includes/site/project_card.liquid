@@ -1,0 +1,30 @@
+{%- comment -%} Featured project card. Param: project {%- endcomment -%}
+{%- assign project = include.project -%}
+{%- assign pub = site.data.publications | where: 'key', project.pub | first -%}
+<li class="project" id="project-{{ pub.key }}">
+  {%- if project.image -%}
+    <div class="project__figure">
+      {%- assign img_path = project.image | prepend: '/assets/img/publication_preview/' -%}
+      {% include figure.liquid path=img_path sizes="(min-width: 992px) 470px, (min-width: 768px) 45vw, 92vw" alt=project.image_alt loading="lazy" zoomable=true %}
+    </div>
+  {%- elsif project.stats -%}
+    <div class="project__figure project__figure--stats" role="img" aria-label="{{ project.stats_alt | escape }}">
+      <dl class="stats">
+        {%- for s in project.stats -%}
+          <div class="stats__item">
+            <dt>{{ s.value }}</dt>
+            <dd>{{ s.label }}</dd>
+          </div>
+        {%- endfor -%}
+      </dl>
+    </div>
+  {%- endif -%}
+  <p class="project__venue">{{ pub.short }}</p>
+  <h3 class="project__title">{{ project.title }}</h3>
+  <p class="project__desc">{{ project.description }}</p>
+  {%- if project.result -%}
+    <p class="project__result"><span class="label">Key result</span> {{ project.result }}</p>
+  {%- endif -%}
+  <p class="project__skills">{{ project.capabilities | join: ' · ' }}</p>
+  {% include site/pub_links.liquid pub=pub %}
+</li>

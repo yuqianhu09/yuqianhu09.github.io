@@ -1,63 +1,38 @@
 ---
 layout: about
-title: Yuqian Hu | 胡彧倩
+title: Yuqian Hu, Ph.D. — Principal Research Scientist
 permalink: /
-nav: true
-nav_order: 0
-subtitle: Principal Scientist at Origin Research
+body_class: home
+description: >-
+  Yuqian Hu, Ph.D., is a Principal Research Scientist at Origin Wireless AI working on applied machine learning,
+  sensor intelligence and AI systems, including foundation models, benchmarks and robust time-series models for
+  ambient sensing.
 
-profile:
-  align: left
+hero:
+  name: Yuqian Hu
+  title: Principal Research Scientist
+  org: Origin Wireless AI
+  org_url: https://www.originwirelessai.com/
+  positioning: Applied Machine Learning · Sensor Intelligence · AI Systems
   image: yuqianhu2.jpg
-  image_circular: true # crops the image to make it circular
-  # more_info: >
-  #   <p>Ph.D.</p>
-  #   <p>Principal Scientist at OriginWireless Research</p>
+  image_alt: Portrait of Yuqian Hu
+  intro: >-
+    I develop machine learning algorithms and intelligent sensing systems that turn noisy, real-world sensor data into
+    reliable perception, with a focus on robustness, generalization, and practical applications.
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+# Research interests shown next to the biography
+interests:
+  - Applied Machine Learning
+  - Time-Series Modeling
+  - Sensor Intelligence and Perception
+  - Signal Processing
+  - Multimodal Learning
+  - Foundation Models and Benchmarking
 
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+selected_publications_limit: 6
+news_limit: 4
 ---
 
-## Biography
+I am a Principal Research Scientist at [Origin Wireless AI](https://www.originwirelessai.com/), where I have developed machine learning algorithms and intelligent systems for real-world sensing and perception since joining in 2022. My research spans applied machine learning, robust time-series modeling, signal processing, sensor data quality assessment, and intelligent perception. I have also contributed to recent collaborative research on foundation models, large-scale benchmarks, and multimodal learning for sensor data.
 
-Yuqian received the B.S. degree in electrical engineering from the University of Science and Technology of China (USTC) in July 2017, and the Ph.D. degree in electrical engineering from the University of Maryland, College Park in 2021, advised by [Prof K. J. Ray Liu](https://kjrayliu.org/) with [the Signal and Information Group (SIG)](http://sig.umd.edu/).
-
-Since 2022, she has been with [Origin Wireless Inc](https://www.originwirelessai.com/) as a Research scientist, where she currently works on AI-driven wireless sensing technologies,
-
-<!-- where she leads research and development efforts in wireless sensing technologies and AI-driven signal processing systems. -->
-
-Her research interests span across wireless sensing, signal processing, Internet-of-Things (IoT) systems, and machine learning. She is particularly interested in developing innovative solutions that verify the wireless signal quality and leverage wireless signals for indoor environmental monitoring and human detection. Her work combines advanced signal processing techniques with machine learning algorithms to enable next-generation IoT applications that can sense and understand the physical world through wireless communication signals.
-
-<!-- Throughout her career, she has contributed to numerous research projects and publications in the fields of wireless sensing and signal processing, with a focus on practical applications that can improve daily life through intelligent sensing technologies. -->
-
-<!--
-<div class="row" style="margin-top: 1.5rem;">
-  <div class="col-md-6">
-    <h2>Education</h2>
-    <ul>
-      <li><b>Ph.D. in Electrical Engineering</b>, 2021, University of Maryland, College Park</li>
-      <li><b>B.S. in Electrical Engineering</b>, 2017, University of Science and Technology of China (USTC)</li>
-    </ul>
-  </div>
-
-  <div class="col-md-6">
-    <h2>Interests</h2>
-    <ul>
-      <li>Wireless Sensing</li>
-      <li>Signal Processing</li>
-      <li>Internet-of-Things (IoT)</li>
-      <li>Machine Learning</li>
-    </ul>
-  </div>
-</div>
--->
+I am particularly interested in translating research into practical, reliable machine learning systems: models that generalize across environments, users and hardware, and that are evaluated rigorously on large-scale real-world data. I have contributed to research published in leading IEEE journals and at conferences including NeurIPS and ACM MobiCom, with additional work presented at ACM MobiSys. Our work received the Best Paper Award at the 2021 IEEE World Forum on Internet of Things (WF-IoT).

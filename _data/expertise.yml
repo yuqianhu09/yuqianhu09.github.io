@@ -1,0 +1,17 @@
+# Areas of expertise shown on the home page. Each skill is grounded in
+# published work listed in _data/publications.yml.
+- title: Applied Machine Learning & Time-Series Modeling
+  description: Deep learning on multichannel sensor streams that generalizes across environments, users and hardware.
+  topics: [Time-series deep learning, Domain generalization, Sequence matching (DTW), Edge inference]
+
+- title: Sensor Intelligence & Perception
+  description: Inferring human activity, presence and location from ambient wireless signals.
+  topics: [Activity and fall detection, Motion-source recognition, Localization and proximity, mmWave imaging]
+
+- title: Signal Processing & Sensor Data Analysis
+  description: Turning raw radio measurements into reliable, learnable signals.
+  topics: [WiFi CSI and mmWave radar, Data quality assessment, Motion and speed estimation, Physics-informed features]
+
+- title: Foundation Models & Benchmarking
+  description: Collaborative research on scalable learning approaches, large-scale sensor datasets, and model evaluation.
+  topics: [Sensor foundation models, Multi-task benchmarking, Multimodal learning, Model evaluation]

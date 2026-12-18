@@ -1,0 +1,88 @@
+# =============================================================================
+# Featured projects (home page and /projects/)
+# =============================================================================
+# Venue, year and links come from _data/publications.yml
+# via `pub`, so they never drift from the publication list.
+#
+#   description   2–3 sentences, drawn from the public paper
+#   result        one key verified result (optional)
+#   capabilities  transferable ML skills demonstrated by the project
+#   image / image_alt, or stats when no public figure is in the repo
+# Order: alternates recent foundation-model work with first-author work.
+# =============================================================================
+
+- pub: zhu2026ambientfm
+  title: "AmbientFM: A Foundation Model for Ambient Sensing"
+  stats:
+    - value: "9.2M"
+      label: "unlabeled CSI samples for pre-training"
+    - value: "439"
+      label: "days of real-home data from 20 commercial device types"
+    - value: "9"
+      label: "downstream tasks from one backbone"
+  stats_alt: "Key figures from the AmbientFM paper"
+  description: >-
+    A single pre-trained backbone for WiFi-based ambient sensing, replacing task-specific models and labelled data
+    collection. Pre-training combines contrastive learning, masked reconstruction and physics-informed objectives.
+  result: "AUROC above 0.90 on all classification benchmarks across 9 downstream tasks."
+  capabilities: [Foundation models, Self-supervised learning, Transfer learning]
+
+- pub: hu2024goodcsi
+  title: "What You Need Is a Good CSI"
+  image: goodcsi_concept.PNG
+  image_alt: >-
+    CSI quality assessment pipeline: CSI-level checks of timestamps, variation and clustering, followed by
+    application-level motion-detection checks, each contrasting good and bad CSI examples.
+  description: >-
+    A layered framework for deciding whether sensor data are fit for machine learning before training or deployment.
+    Signal-level checks of timing and amplitude consistency feed application-level tests such as motion detection.
+  result: "Validated across multiple WiFi chipsets."
+  capabilities: [Data quality assessment, Sensor validation, Hardware heterogeneity]
+
+- pub: zhu2025csibench
+  title: "CSI-Bench: In-the-Wild Benchmark for Multi-task WiFi Sensing"
+  image: csibench_concept.PNG
+  image_alt: >-
+    CSI-Bench overview: commercial routers and edge devices in homes, with example scenes for fall detection,
+    breathing, motion source recognition, localization, proximity, activity and user identification.
+  description: >-
+    A large-scale benchmark collected with commercial edge devices in everyday homes rather than the lab. It provides
+    task-specific and co-labeled multi-task datasets with standardized splits and baselines.
+  result: "Over 461 hours of data from 26 environments and 35 users, publicly released."
+  capabilities: [Dataset design, Benchmarking, Multi-task learning]
+
+- pub: hu2021defall
+  title: "DeFall: Environment-Independent Passive Fall Detection"
+  image: defall_concept.PNG
+  image_alt: >-
+    DeFall pipeline: a template-generating stage using speed and acceleration estimation with dynamic time warping,
+    and a decision-making stage that matches a live CSI stream against the template.
+  description: >-
+    Fall detection from WiFi signals that works in new environments without retraining. Speed and acceleration
+    estimated from CSI time series are matched against a fall template built with augmented dynamic time warping.
+  result: "Above 95% detection rate with under 1.5% false alarms, using a single transceiver pair."
+  capabilities: [Time-series modeling, Domain generalization, Physics-informed features]
+
+- pub: zhu2025scalingwifisensing
+  title: "Scaling WiFi Sensing to Real-World Homes"
+  image: experience_paper_concept.PNG
+  image_alt: >-
+    System architecture: IoT devices transmit to a router; a sensing-quality check feeds foundation, proximity and
+    hybrid modules, with subject recognition in the cloud and results shown in a mobile app.
+  description: >-
+    Lessons from a two-year deployment on commodity routers and IoT devices across 15 homes. The system addresses
+    non-human false alarms, hardware heterogeneity, multi-user interference and edge-compute limits.
+  result: "Non-human false alarms reduced from 63.1% to 8.4%."
+  capabilities: [Production ML, Robustness, Edge–cloud systems]
+
+- pub: wang2022boostingtextvqa
+  title: "TAG: Text-aware Visual Question-Answer Generation"
+  image: tag_concept.PNG
+  image_alt: >-
+    TAG framework: scene text in an image feeds an answer and question generator, producing new question–answer
+    pairs that augment the Text-VQA training set.
+  description: >-
+    Generates new question–answer pairs from scene text that existing annotations leave unused, augmenting Text-VQA
+    training data. A multimodal transformer produces diverse, accurate pairs for each image.
+  result: "Improves Text-VQA on TextVQA and ST-VQA without extra labelling."
+  capabilities: [Vision–language models, Multimodal transformers, Data augmentation]

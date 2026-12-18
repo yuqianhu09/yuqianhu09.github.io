@@ -1,0 +1,655 @@
+# =============================================================================
+# Patent portfolio — verified public records listing Yuqian Hu as an inventor
+# =============================================================================
+# Drives the home-page "Selected Patents" and the /patents/ page.
+#
+# Structure: one entry per patent FAMILY (invention); each family lists every
+# jurisdiction-specific FILING. A published application and its later grant are
+# the same filing: both identifiers are kept on one record.
+#
+# Two sources:
+#  - verified: true   checked field-by-field against the full public record
+#                     (Google Patents, mirroring USPTO data): numbers, dates,
+#                     inventors, grant and legal status.
+#  - verified: false  taken from a co-inventor's public patent list
+#                     (https://sites.google.com/site/beibeibbwang/Publications):
+#                     title, application number, filing date and inventors as
+#                     listed. Shown as "Patent application" with grant status
+#                     not independently verified. Upgrade to verified once the
+#                     official record has been checked.
+# Families group filings whose listed invention titles match.
+#
+# Filing fields
+#   jurisdiction        US | EP | JP | CN | WO ...    office: display name
+#   application_number  filing_date
+#   publication_number  publication_date   (pre-grant publication, if any)
+#   grant_number        grant_date         (if granted)
+#   status              granted (verified only) | application   (drives the status filter)
+#   identifier          used when the source gives a patent number but no application number
+#   title_as_listed     filing title exactly as listed, when it differs from the family title
+#   reported_status     legal status exactly as publicly reported
+#   inventors           official order; names shown in title case
+# =============================================================================
+
+- id: wireless-sensing-using-a-foundation-model
+  title: Wireless sensing using a foundation model
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 19/260,558
+      filing_date: "2025-07-06"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Guozhen Zhu
+        - Yuqian Hu
+        - Beibei Wang
+        - Muhammed Zahid Ozturk
+        - Sakila S. Jayaweera
+        - Wei-Hsiang Wang
+        - Weihang Gao
+        - Jiaxuan Zhang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: high-resolution-human-imaging-using-neural-network
+  title: High resolution human imaging using neural network
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 19/004,301
+      filing_date: "2024-12-28"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Sakila S. Jayaweera
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - Guozhen Zhu
+        - Wei-Hsiang Wang
+        - Beibei Wang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: wireless-sensing-using-measurement-enhancement
+  title: Wireless sensing using measurement enhancement
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 18/991,629
+      filing_date: "2024-12-22"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Wei-Hsiang Wang
+        - Beibei Wang
+        - Yuqian Hu
+        - Guozhen Zhu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: sound-sensing-and-wireless-sensing
+  title: Method, apparatus, and system for sound sensing and wireless sensing
+  filings:
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 24210184.8
+      filing_date: "2024-10-31"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      title_as_listed: METHOD, APPARATUS AND SYSTEM FOR SOUND SENDING AND WIRELESS SENSING
+      inventors:
+        - Beibei Wang
+        - Muhammed Zahid Ozturk
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Yi Han
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Chun-I Chen
+        - Dan Bugos
+        - Peng Zan
+        - Guozhen Zhu
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2022-095307
+      filing_date: "2022-06-13"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Beibei Wang
+        - Muhammed Zahid Ozturk
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Yi Han
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Chun-I Chen
+        - Dan Bugos
+        - Peng Zan
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 22178761.7
+      filing_date: "2022-06-13"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Beibei Wang
+        - Muhammed Zahid Ozturk
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Yi Han
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Chun-I Chen
+        - Dan Bugos
+        - Peng Zan
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: gait-recognition
+  title: Method, apparatus, and system for wireless gait recognition
+  filings:
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2024-097595
+      filing_date: "2024-06-17"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Feng Zhang
+        - Beibei Wang
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Xiaolu Zeng
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Jeng-Feng Lee
+        - Chao-Lun Mai
+        - Zhung-Han Wu
+        - Dan Bugos
+        - Chun-Chia Jack Shi
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 20157771.5
+      filing_date: "2020-02-17"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Chenshu Wu
+        - Feng Zhang
+        - Beibei Wang
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Xiaolu Zeng
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Jeng-Feng Lee
+        - Chao-Lun Mai
+        - Zhung-Han Wu
+        - Dan Bugos
+        - Chun-Chia Jack Shi
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2020-024532
+      filing_date: "2020-02-17"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Feng Zhang
+        - Beibei Wang
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Xiaolu Zeng
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Jeng-Feng Lee
+        - Chao-Lun Mai
+        - Zhung-Han Wu
+        - Dan Bugos
+        - Chun-Chia Jack Shi
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: US
+      office: United States
+      application_number: US 16/790,610
+      filing_date: "2020-02-13"
+      publication_number: US 2020/0202117 A1
+      publication_date: "2020-06-25"
+      grant_number: US 11,928,894 B2
+      grant_date: "2024-03-12"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Chenshu Wu
+        - Feng Zhang
+        - Beibei Wang
+        - Yuqian Hu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US11928894B2/en
+      verified: true
+      source_listed: true
+- id: wireless-detection-sensing-and-learning
+  title: Method, apparatus, and system for wireless detection, sensing and learning
+  filings:
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2024-002021
+      filing_date: "2024-01-10"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Guozhen Zhu
+        - Beibei Wang
+        - Yuqian Hu
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - K. J. Ray Liu
+        - Weihang Gao
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 24150597.3
+      filing_date: "2024-01-05"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Guozhen Zhu
+        - Beibei Wang
+        - Yuqian Hu
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - K. J. Ray Liu
+        - Weihang Gao
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: deep-learning-sensing
+  title: Method, apparatus, and system for wireless sensing based on deep learning
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 18/401,681
+      filing_date: "2024-01-01"
+      publication_number: US 2024/0175983 A1
+      publication_date: "2024-05-30"
+      grant_number: US 12,352,889 B2
+      grant_date: "2025-07-08"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Guozhen Zhu
+        - Beibei Wang
+        - Weihang Gao
+        - Yuqian Hu
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US12352889B2/en
+      verified: true
+      source_listed: true
+  selected: true
+- id: wireless-human-and-nonhuman-motion-detection
+  title: Method, apparatus, and system for wireless human and non-human motion detection
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 18/391,529
+      filing_date: "2023-12-20"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Guozhen Zhu
+        - Beibei Wang
+        - Yuqian Hu
+        - Chenshu Wu
+        - Xiaolu Zeng
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: proximity-detection
+  title: Method, apparatus, and system for wireless proximity detection
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 18/379,622
+      filing_date: "2023-10-12"
+      publication_number: US 2024/0064691 A1
+      publication_date: "2024-02-22"
+      grant_number: US 12,256,360 B2
+      grant_date: "2025-03-18"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Yuqian Hu
+        - Guozhen Zhu
+        - Beibei Wang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US12256360B2/en
+      verified: true
+      source_listed: true
+  selected: true
+- id: wireless-monitoring-sensing-and-localization
+  title: Method, apparatus, and system for wireless monitoring, sensing and localization
+  filings:
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2023-101874
+      filing_date: "2023-06-21"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Muhammed Zahid Ozturk
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - Beibei Wang
+        - K. J. Ray Liu
+        - Yi Han
+        - David N. Claffey
+        - Hung-Quoc Duc Lai
+        - Linghe Wang
+        - Chun-I Chen
+        - Jack Chun-Chia Shih
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 23180767.8
+      filing_date: "2023-06-21"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Muhammed Zahid Ozturk
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - Beibei Wang
+        - K. J. Ray Liu
+        - Yi Han
+        - David N. Claffey
+        - Hung-Quoc Duc Lai
+        - Linghe Wang
+        - Chun-I Chen
+        - Jack Chun-Chia Shih
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: correlationbased-wireless-monitoring-and-localization
+  title: Method, apparatus, and system for correlation-based wireless monitoring and localization
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 18/211,567
+      filing_date: "2023-06-19"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Sai Deepika Regani
+        - Yuqian Hu
+        - Beibei Wang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: identifying-qualifying-devices
+  title: Method, apparatus, and system for identifying and qualifying devices for wireless sensing
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 17/838,231
+      filing_date: "2022-06-12"
+      publication_number: US 2022/0303167 A1
+      publication_date: "2022-09-22"
+      grant_number: US 12,695,658 B2
+      grant_date: "2026-07-28"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Beibei Wang
+        - Yuqian Hu
+        - Yi Han
+        - Hung-Quoc Duc Lai
+        - David N. Claffey
+        - Chun-I Chen
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US12695658B2/en
+      verified: true
+      source_listed: true
+  selected: true
+- id: linkwise-motion-statistics
+  title: Method, apparatus, and system for wireless sensing based on linkwise motion statistics
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 17/838,244
+      filing_date: "2022-06-12"
+      publication_number: US 2022/0299619 A1
+      publication_date: "2022-09-22"
+      grant_number: US 12,216,190 B2
+      grant_date: "2025-02-04"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Yuqian Hu
+        - Beibei Wang
+        - Sai Deepika Regani
+        - Peng Zan
+        - Chenshu Wu
+        - Dan Bugos
+        - Xiaolu Zeng
+        - Hung-Quoc Duc Lai
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US12216190B2/en
+      verified: true
+      source_listed: true
+- id: wireless-monitoring-to-ensure-security
+  title: Method, apparatus, and system for wireless monitoring to ensure security
+  filings:
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 21200823.9
+      filing_date: "2021-10-04"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Chenshu Wu
+        - Beibei Wang
+        - Oscar Chi-Lim Au
+        - K. J. Ray Liu
+        - Chao-Lun Mai
+        - Dan Bugos
+        - Hung-Quoc Duc Lai
+        - Spencer Maid
+        - Yuqian Hu
+        - Sai Deepika Regani
+        - Muhammed Zahid Ozturk
+        - Xiaolu Zeng
+        - Fengyu Wang
+        - Jeng-Feng Lee
+        - Peng Zan
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: wireless-vital-monitoring-using-high-frequency-signals
+  title: Method, apparatus, and system for wireless vital monitoring using high frequency signals
+  filings:
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2021-055725
+      filing_date: "2021-03-29"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Fengyu Wang
+        - Beibei Wang
+        - Xiaolu Zeng
+        - Chenshu Wu
+        - Yuqian Hu
+        - Muhammed Zahid Ozturk
+        - Feng Zhang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 21165729.1
+      filing_date: "2021-03-29"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Fengyu Wang
+        - Beibei Wang
+        - Xiaolu Zeng
+        - Chenshu Wu
+        - Yuqian Hu
+        - Muhammed Zahid Ozturk
+        - Feng Zhang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: keystroke-tracking
+  title: Method, apparatus, and system for wirelessly tracking keystrokes
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 17/214,836
+      filing_date: "2021-03-27"
+      publication_number: US 2021/0215788 A1
+      publication_date: "2021-07-15"
+      grant_number: US 11,500,057 B2
+      grant_date: "2022-11-15"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Yuqian Hu
+        - Beibei Wang
+        - Chenshu Wu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US11500057B2/en
+      verified: true
+      source_listed: true
+  selected: true
+- id: wireless-sensing-monitoring-and-recognition
+  title: Method, apparatus, and system for wireless sensing, monitoring and recognition
+  filings:
+    - jurisdiction: EP
+      office: European Patent Office
+      application_number: EP 21158553.4
+      filing_date: "2021-02-23"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Chenshu Wu
+        - Beibei Wang
+        - Sai Deepika Regani
+        - Feng Zhang
+        - Yuqian Hu
+        - Hung-Quoc Duc Lai
+        - Oscar Chi-Lim Au
+        - Dan Bugos
+        - Wenchao Xi
+        - Min Wu
+        - K. J. Ray Liu
+      link: https://sites.google.com/site/beibeibbwang/Publications
+    - jurisdiction: JP
+      office: Japan
+      application_number: JP 2021-026650
+      filing_date: "2021-02-22"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Chenshu Wu
+        - Beibei Wang
+        - Sai Deepika Regani
+        - Feng Zhang
+        - Yuqian Hu
+        - Hung-Quoc Duc Lai
+        - Oscar Chi-Lim Au
+        - Dan Bugos
+        - Wenchao Xi
+        - Min Wu
+        - K. J. Ray Liu
+      link: https://sites.google.com/site/beibeibbwang/Publications
+- id: fall-down-detection
+  title: Method, apparatus, and system for fall-down detection based on a wireless signal
+  filings:
+    - jurisdiction: US
+      office: United States
+      application_number: US 17/180,762
+      filing_date: "2021-02-20"
+      publication_number: US 2021/0173045 A1
+      publication_date: "2021-06-10"
+      grant_number: US 11,531,087 B2
+      grant_date: "2022-12-20"
+      status: granted
+      reported_status: Active
+      inventors:
+        - Yuqian Hu
+        - Feng Zhang
+        - Beibei Wang
+        - Chenshu Wu
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+      link: https://patents.google.com/patent/US11531087B2/en
+      verified: true
+      source_listed: true
+  selected: true
+- id: wireless-proximity-sensing
+  title: Method, apparatus, and system for wireless proximity sensing
+  filings:
+    - jurisdiction: US
+      office: United States
+      # Reference lists this as U.S. Patent No. 11,500,058, granted 2022-11-15 (not yet checked against the official record).
+      identifier: US 11,500,058
+      filing_date: "2021-02-20"
+      status: application
+      reported_status: Grant status not independently verified
+      verified: false
+      inventors:
+        - Yuqian Hu
+        - Beibei Wang
+        - Muhammed Zahid Ozturk
+        - Feng Zhang
+        - K. J. Ray Liu
+        - Oscar Chi-Lim Au
+        - Xiaolu Zeng
+        - Chenshu Wu
+        - Fengyu Wang
+      link: https://sites.google.com/site/beibeibbwang/Publications

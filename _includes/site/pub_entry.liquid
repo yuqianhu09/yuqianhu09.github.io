@@ -1,0 +1,33 @@
+{%- comment -%} One publication. Params: pub, thumb (bool) {%- endcomment -%}
+{%- assign pub = include.pub -%}
+<li class="pub{% if include.thumb %} pub--with-thumb{% endif %}" id="{{ pub.key }}">
+  {%- if include.thumb -%}
+    {%- if pub.preview -%}
+      <div class="pub__thumb">
+        {%- assign thumb_path = pub.preview | prepend: '/assets/img/publication_preview/' -%}
+        {%- capture thumb_alt %}Overview figure for {{ pub.title }}{% endcapture -%}
+        {% include figure.liquid path=thumb_path sizes="170px" alt=thumb_alt loading="lazy" zoomable=true %}
+      </div>
+    {%- else -%}
+      <div class="pub__thumb pub__thumb--empty" aria-hidden="true"></div>
+    {%- endif -%}
+  {%- endif -%}
+  <div class="pub__body">
+    <h3 class="pub__title">{{ pub.title }}</h3>
+    <p class="pub__authors">{% include site/authors.liquid authors=pub.authors %}</p>
+    <p class="pub__venue">
+      <em>{{ pub.venue }}</em>
+      {%- if pub.volume %}, vol. {{ pub.volume }}{% endif -%}
+      {%- if pub.number %}, no. {{ pub.number }}{% endif -%}
+      {%- if pub.pages %}, pp. {{ pub.pages }}{% endif -%}
+      , {{ pub.year }}.
+      {%- if pub.note %}
+        <span class="pub__note">{{ pub.note }}.</span>
+      {%- endif -%}
+      {%- if pub.award %}
+        <span class="pub__award">{{ pub.award }}</span>
+      {%- endif -%}
+    </p>
+    {% include site/pub_links.liquid pub=pub %}
+  </div>
+</li>

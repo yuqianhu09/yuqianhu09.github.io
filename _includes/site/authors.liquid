@@ -1,0 +1,15 @@
+{%- comment -%} Renders an author list; highlights Yuqian Hu. Param: authors (array) {%- endcomment -%}
+{%- for a in include.authors -%}
+  {%- unless forloop.first -%}
+    {%- if forloop.last -%}
+      {%- if forloop.length > 2 -%},{%- endif %} and
+    {% else -%}
+      ,
+    {% endif -%}
+  {%- endunless -%}
+  {%- if a == 'Yuqian Hu' -%}
+    <strong class="pub__me">{{ a }}</strong>
+  {%- else -%}
+    {{ a }}
+  {%- endif -%}
+{%- endfor -%}

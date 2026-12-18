@@ -1,0 +1,376 @@
+# =============================================================================
+# Publications — single source of truth
+# =============================================================================
+# This file drives the home-page "Selected Publications", the full
+# /publications/ page, and the publication details shown on project cards.
+# `_bibliography/papers.bib` is generated from it: run
+#   python3 bin/publications_to_bib.py
+# after editing.
+#
+# Fields
+#   key        unique id (referenced by _data/projects.yml)
+#   title      exact published title
+#   authors    ordered list; "Yuqian Hu" is highlighted automatically
+#   venue      full venue name;  short: compact label used on cards
+#   type       conference | journal | workshop | poster | demo | preprint | thesis
+#   year       publication year (journal issue year where applicable)
+#   note       optional qualifier shown after the venue (e.g. track, poster)
+#   selected   true -> shown on the home page
+#   preview    figure in assets/img/publication_preview/
+#   links      doi | arxiv | pdf | openreview | code | dataset | project | handle
+#
+# All metadata below was verified against public records (publisher DOI
+# metadata via Crossref, arXiv, OpenReview, UMD DRUM, BMVC proceedings).
+# =============================================================================
+
+# ---------------------------------------------------------------- 2026
+- key: zhu2026ambientfm
+  title: "AmbientFM: A Foundation Model for Ambient Sensing"
+  authors: [Guozhen Zhu, Yuqian Hu, Sakila S. Jayaweera, Weihang Gao, Wei-Hsiang Wang, Jiaxuan Zhang, Beibei Wang, Chenshu Wu, K. J. Ray Liu]
+  venue: "Annual Conference on Neural Information Processing Systems (NeurIPS)"
+  short: "NeurIPS 2026"
+  type: conference
+  year: 2026
+  note: "Earlier version: “AM-FM: A Foundation Model for Ambient Intelligence Through WiFi”"
+  selected: true
+  links:
+    arxiv: "2602.11200"
+    openreview: "https://openreview.net/forum?id=RxX10wg674"
+
+- key: zhu2026csitextbench
+  title: "CSI-TextBench: A Dataset and Benchmark for Language-Grounded Ambient Sensing Perception"
+  authors: [Guozhen Zhu, Yuqian Hu, Sakila S. Jayaweera, Wei-Hsiang Wang, Beibei Wang, K. J. Ray Liu]
+  venue: "Annual Conference on Neural Information Processing Systems (NeurIPS)"
+  short: "NeurIPS 2026"
+  type: conference
+  year: 2026
+  selected: true
+  links:
+    arxiv: "2610.34616"
+
+# ---------------------------------------------------------------- 2025
+- key: zhu2025csibench
+  title: "CSI-Bench: A Large-Scale In-the-Wild Dataset for Multi-task WiFi Sensing"
+  authors: [Guozhen Zhu, Yuqian Hu, Weihang Gao, Wei-Hsiang Wang, Beibei Wang, K. J. Ray Liu]
+  venue: "Annual Conference on Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track"
+  short: "NeurIPS 2025"
+  type: conference
+  year: 2025
+  selected: true
+  preview: csibench_concept.PNG
+  links:
+    arxiv: "2505.21866"
+    openreview: "https://openreview.net/forum?id=W1WJeqsxnX"
+    code: "https://github.com/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark"
+    dataset: "https://www.kaggle.com/datasets/guozhenjennzhu/csi-bench"
+    project: "https://ai-iot-sensing.github.io/projects/project.html"
+
+- key: zhu2025scalingwifisensing
+  title: "Scaling WiFi Sensing for Ubiquitous Home Monitoring: Lessons from Real-World Deployment on Millions of Devices"
+  authors: [Guozhen Zhu, Yuqian Hu, Chenshu Wu, Wei-Hsiang Wang, Beibei Wang, K. J. Ray Liu]
+  venue: "arXiv preprint arXiv:2506.04322"
+  short: "arXiv 2025"
+  type: preprint
+  year: 2025
+  note: "Earlier version: “Experience Paper: Scaling WiFi Sensing to Millions of Commodity Devices for Ubiquitous Home Monitoring”"
+  preview: experience_paper_concept.PNG
+  links:
+    arxiv: "2506.04322"
+
+- key: wang2025passivetracking
+  title: "Poster: Efficient Passive Tracking using Commodity WiFi with Single-Shot Training"
+  authors: [Wei-Hsiang Wang, Yuqian Hu, Guozhen Zhu, Beibei Wang, K. J. Ray Liu]
+  venue: "Proceedings of the 23rd Annual International Conference on Mobile Systems, Applications and Services (ACM MobiSys ’25)"
+  short: "MobiSys 2025"
+  type: poster
+  year: 2025
+  pages: "601–602"
+  note: "Poster"
+  links:
+    doi: "10.1145/3711875.3734563"
+
+- key: regani2025fallaware
+  title: "FallAware: An Explainable Learning Approach to Robust Fall Detection With WiFi"
+  authors: [Sai Deepika Regani, Beibei Wang, Yuqian Hu, Guozhen Zhu, K. J. Ray Liu]
+  venue: "IEEE Journal of Selected Areas in Sensors"
+  short: "IEEE JSAS 2025"
+  type: journal
+  year: 2025
+  volume: "2"
+  pages: "71–83"
+  preview: fallaware_concept.PNG
+  links:
+    doi: "10.1109/JSAS.2024.3520517"
+
+- key: zhu2025srcsense
+  title: "SrcSense: Robust WiFi-Based Motion Source Recognition via Signal-Informed Deep Learning"
+  authors: [Guozhen Zhu, Beibei Wang, Weihang Gao, Yuqian Hu, Chenshu Wu, K. J. Ray Liu]
+  venue: "IEEE Journal of Selected Areas in Sensors"
+  short: "IEEE JSAS 2025"
+  type: journal
+  year: 2025
+  volume: "2"
+  pages: "40–53"
+  preview: srcsense_concept.PNG
+  links:
+    doi: "10.1109/JSAS.2024.3517514"
+
+- key: jayaweera2024hrnet
+  title: "HRNet: High-Resolution Neural Network for Human Imaging Using mmWave Radar"
+  authors: [Sakila S. Jayaweera, Sai Deepika Regani, Yuqian Hu, Beibei Wang, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2025"
+  type: journal
+  year: 2025
+  volume: "12"
+  pages: "881–893"
+  preview: hrnet_concept.PNG
+  links:
+    doi: "10.1109/JIOT.2024.3470813"
+
+# ---------------------------------------------------------------- 2024
+- key: hu2024goodcsi
+  title: "What You Need Is a Good CSI"
+  authors: [Yuqian Hu, Guozhen Zhu, Wei-Hsiang Wang, Beibei Wang, K. J. Ray Liu]
+  venue: "Proceedings of the 30th Annual International Conference on Mobile Computing and Networking (ACM MobiCom ’24)"
+  short: "MobiCom 2024"
+  type: conference
+  year: 2024
+  pages: "1608–1610"
+  selected: true
+  preview: goodcsi_concept.PNG
+  links:
+    doi: "10.1145/3636534.3697434"
+
+- key: wang2024passivewifi
+  title: "Passive WiFi-Based Indoor Localization Through Multi-Domain Features"
+  authors: [Wei-Hsiang Wang, Beibei Wang, Yuqian Hu, Guozhen Zhu, K. J. Ray Liu]
+  venue: "IEEE 10th World Forum on Internet of Things (WF-IoT)"
+  short: "WF-IoT 2024"
+  type: conference
+  year: 2024
+  pages: "530–535"
+  preview: passive_wifi_localization_concept.PNG
+  links:
+    doi: "10.1109/WF-IoT62078.2024.10811324"
+
+- key: wang2024roomlevel
+  title: "Device-Free Room-Level Localization With WiFi Utilizing Spatial-Frequency–Time Diversity"
+  authors: [Wei-Hsiang Wang, Beibei Wang, Yuqian Hu, Guozhen Zhu, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2024"
+  type: journal
+  year: 2024
+  volume: "11"
+  number: "21"
+  pages: "35689–35698"
+  links:
+    doi: "10.1109/JIOT.2024.3437169"
+
+- key: zhu2024practicalwifidemo
+  title: "Demo: Practical WiFi Sensing for Human and Non-human Motion Identification on the Edge"
+  authors: [Guozhen Zhu, Yuqian Hu, Beibei Wang, Chenshu Wu, Weihang Gao, K. J. Ray Liu]
+  venue: "Proceedings of the 22nd Annual International Conference on Mobile Systems, Applications and Services (ACM MobiSys ’24)"
+  short: "MobiSys 2024"
+  type: demo
+  year: 2024
+  pages: "608–609"
+  note: "Demo"
+  links:
+    doi: "10.1145/3643832.3661841"
+
+- key: zhu2024percomw
+  title: "WiFi-Based Robust Human and Non-human Motion Recognition With Deep Learning"
+  authors: [Guozhen Zhu, Beibei Wang, Weihang Gao, Yuqian Hu, Chenshu Wu, K. J. Ray Liu]
+  venue: "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)"
+  short: "PerCom Workshops 2024"
+  type: workshop
+  year: 2024
+  pages: "769–774"
+  links:
+    doi: "10.1109/PerComWorkshops59983.2024.10502413"
+
+- key: zhu2023wimoid
+  title: "Wi-MoID: Human and Nonhuman Motion Discrimination Using WiFi With Edge Computing"
+  authors: [Guozhen Zhu, Yuqian Hu, Beibei Wang, Chenshu Wu, Xiaolu Zeng, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2024"
+  type: journal
+  year: 2024
+  volume: "11"
+  number: "8"
+  pages: "13900–13912"
+  preview: wimoid_concept.PNG
+  links:
+    doi: "10.1109/JIOT.2023.3339544"
+
+# ---------------------------------------------------------------- 2023
+- key: hu2023robustproximity
+  title: "Robust Proximity Detection Using On-Device Gait Monitoring"
+  authors: [Yuqian Hu, Guozhen Zhu, Beibei Wang, K. J. Ray Liu]
+  venue: "IEEE 9th World Forum on Internet of Things (WF-IoT)"
+  short: "WF-IoT 2023"
+  type: conference
+  year: 2023
+  pages: "1–6"
+  preview: robust_proximity_gait_concept.PNG
+  links:
+    doi: "10.1109/WF-IoT58464.2023.10539587"
+    arxiv: "2404.19182"
+
+- key: jayaweera2023mmid
+  title: "mmID: High-Resolution mmWave Imaging for Human Identification"
+  authors: [Sakila S. Jayaweera, Sai Deepika Regani, Yuqian Hu, Beibei Wang, K. J. Ray Liu]
+  venue: "IEEE 9th World Forum on Internet of Things (WF-IoT)"
+  short: "WF-IoT 2023"
+  type: conference
+  year: 2023
+  pages: "1–6"
+  links:
+    doi: "10.1109/WF-IoT58464.2023.10539484"
+    arxiv: "2402.00996"
+
+- key: hu2023robust
+  title: "Robust Passive Proximity Detection Using Wi-Fi"
+  authors: [Yuqian Hu, Muhammed Zahid Ozturk, Beibei Wang, Chenshu Wu, Feng Zhang, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2023"
+  type: journal
+  year: 2023
+  volume: "10"
+  number: "7"
+  pages: "6221–6234"
+  preview: robust_proximity_concept.PNG
+  links:
+    doi: "10.1109/JIOT.2022.3224701"
+
+- key: regani2023gwrite
+  title: "GWrite: Enabling Through-the-Wall Gesture Writing Recognition Using WiFi"
+  authors: [Sai Deepika Regani, Beibei Wang, Yuqian Hu, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2023"
+  type: journal
+  year: 2023
+  volume: "10"
+  number: "7"
+  pages: "5977–5991"
+  preview: gwrite_concept.PNG
+  links:
+    doi: "10.1109/JIOT.2022.3224313"
+
+# ---------------------------------------------------------------- 2022
+- key: wang2022boostingtextvqa
+  title: "TAG: Boosting Text-VQA via Text-aware Visual Question-answer Generation"
+  authors: [Jun Wang, Mingfei Gao, Yuqian Hu, Ramprasaath R. Selvaraju, Chetan Ramaiah, Ran Xu, Joseph F. JaJa, Larry S. Davis]
+  venue: "British Machine Vision Conference (BMVC)"
+  short: "BMVC 2022"
+  type: conference
+  year: 2022
+  selected: true
+  preview: tag_concept.PNG
+  links:
+    pdf: "https://papers.bmvc2022.cvml.group/0033.pdf"
+    arxiv: "2208.01813"
+    code: "https://github.com/HenryJunW/TAG"
+
+- key: regani2022wifiindoorlocalization
+  title: "WiFi-Based Robust Indoor Localization for Daily Activity Monitoring"
+  authors: [Sai Deepika Regani, Yuqian Hu, Beibei Wang, K. J. Ray Liu]
+  venue: "Proceedings of the 1st ACM Workshop on Mobile and Wireless Sensing for Smart Healthcare (MWSSH ’22)"
+  short: "MWSSH 2022"
+  type: workshop
+  year: 2022
+  pages: "1–6"
+  preview: wilo_concept.PNG
+  links:
+    doi: "10.1145/3556551.3561187"
+
+- key: hu2021defall
+  title: "DeFall: Environment-Independent Passive Fall Detection Using WiFi"
+  authors: [Yuqian Hu, Feng Zhang, Chenshu Wu, Beibei Wang, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2022"
+  type: journal
+  year: 2022
+  volume: "9"
+  number: "11"
+  pages: "8515–8530"
+  selected: true
+  preview: defall_concept.PNG
+  links:
+    doi: "10.1109/JIOT.2021.3116136"
+
+- key: hu2021mmkey
+  title: "mmKey: Universal Virtual Keyboard Using a Single Millimeter-Wave Radio"
+  authors: [Yuqian Hu, Beibei Wang, Chenshu Wu, K. J. Ray Liu]
+  venue: "IEEE Internet of Things Journal"
+  short: "IEEE IoT-J 2022"
+  type: journal
+  year: 2022
+  volume: "9"
+  number: "1"
+  pages: "510–524"
+  preview: mmkey_concept.PNG
+  links:
+    doi: "10.1109/JIOT.2021.3084560"
+
+# ---------------------------------------------------------------- 2021
+- key: hu2021dissertation
+  title: "Wireless Sensing for Activity Monitoring and Detection"
+  authors: [Yuqian Hu]
+  venue: "Ph.D. Dissertation, University of Maryland, College Park"
+  short: "Ph.D. Dissertation 2021"
+  type: thesis
+  year: 2021
+  links:
+    doi: "10.13016/zzsm-7bpc"
+    handle: "http://hdl.handle.net/1903/28469"
+
+- key: hu2021proximityicassp
+  title: "Robust Device-Free Proximity Detection Using WiFi"
+  authors: [Yuqian Hu, Muhammed Zahid Ozturk, Feng Zhang, Beibei Wang, K. J. Ray Liu]
+  venue: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+  short: "ICASSP 2021"
+  type: conference
+  year: 2021
+  pages: "7918–7922"
+  links:
+    doi: "10.1109/ICASSP39728.2021.9414707"
+
+- key: hu2021mmkeywfiot
+  title: "Universal Virtual Keyboard Using 60 GHz mmWave Radar"
+  authors: [Yuqian Hu, Beibei Wang, Chenshu Wu, K. J. Ray Liu]
+  venue: "IEEE 7th World Forum on Internet of Things (WF-IoT)"
+  short: "WF-IoT 2021"
+  type: conference
+  year: 2021
+  pages: "385–390"
+  award: "Best Paper Award"
+  links:
+    doi: "10.1109/WF-IoT51360.2021.9595474"
+
+- key: wu2020gaitway
+  title: "GaitWay: Monitoring and Recognizing Gait Speed Through the Walls"
+  authors: [Chenshu Wu, Feng Zhang, Yuqian Hu, K. J. Ray Liu]
+  venue: "IEEE Transactions on Mobile Computing"
+  short: "IEEE TMC 2021"
+  type: journal
+  year: 2021
+  volume: "20"
+  number: "6"
+  pages: "2186–2199"
+  preview: gaitway_concept.PNG
+  links:
+    doi: "10.1109/TMC.2020.2975158"
+
+# ---------------------------------------------------------------- 2020
+- key: hu2020falldetectionicassp
+  title: "A WiFi-Based Passive Fall Detection System"
+  authors: [Yuqian Hu, Feng Zhang, Chenshu Wu, Beibei Wang, K. J. Ray Liu]
+  venue: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+  short: "ICASSP 2020"
+  type: conference
+  year: 2020
+  pages: "1723–1727"
+  links:
+    doi: "10.1109/ICASSP40776.2020.9054753"

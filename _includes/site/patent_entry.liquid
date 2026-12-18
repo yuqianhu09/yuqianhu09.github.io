@@ -1,0 +1,20 @@
+{%- comment -%} Compact home-page entry for one patent family. Param: family {%- endcomment -%}
+{%- assign family = include.family -%}
+{%- assign granted = family.filings | where: 'status', 'granted' -%}
+{%- assign f = granted.first | default: family.filings.first -%}
+<li class="pub" id="patent-{{ family.id }}">
+  <div class="pub__body">
+    <h3 class="pub__title">{{ family.title }}</h3>
+    <p class="pub__authors">{% include site/authors.liquid authors=f.inventors %}</p>
+    <p class="pub__venue">
+      {%- if f.status == 'granted' -%}
+        {{ f.grant_number }}, granted {{ f.grant_date | date: '%Y' }}.
+      {%- else -%}
+        {{ f.publication_number }}, published application, {{ f.publication_date | date: '%Y' }}.
+      {%- endif -%}
+    </p>
+    <ul class="inline-links">
+      <li><a href="{{ f.link }}">Patent record</a></li>
+    </ul>
+  </div>
+</li>

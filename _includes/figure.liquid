@@ -1,6 +1,17 @@
-{% assign img_path = include.path | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.tiff' | remove: '.gif' %}
+{% assign img_path = include.path
+  | remove: '.jpg'
+  | remove: '.jpeg'
+  | remove: '.png'
+  | remove: '.tiff'
+  | remove: '.gif'
+  | remove: '.JPG'
+  | remove: '.JPEG'
+  | remove: '.PNG'
+  | remove: '.TIFF'
+  | remove: '.GIF'
+%}
 {% assign parts = include.path | split: '.' %}
-{% assign ext = parts.last %}
+{% assign ext = parts.last | downcase %}
 
 <figure
   {% if include.slot %}

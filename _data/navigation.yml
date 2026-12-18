@@ -1,0 +1,11 @@
+# Top navigation. Links starting with "/#" point to sections of the home page.
+# To show the CV link later, add your PDF to assets/pdf/ and uncomment the CV entry.
+- title: About
+  url: /#about
+- title: Projects
+  url: /#projects
+- title: Publications
+  url: /publications/
+# - title: CV
+#   url: /assets/pdf/Yuqian_Hu_CV.pdf
+#   external: true

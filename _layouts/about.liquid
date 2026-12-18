@@ -1,85 +1,168 @@
 ---
 layout: default
 ---
-<div class="post about-page-layout">
-  <div class="about-container">
-    <main class="about-content">
-      <div class="profile-layout-container">
-        <!-- 左列：头像 + 名字 + title + 图标 -->
-        <div class="profile-left-column">
-          {% if page.profile and page.profile.image %}
-            {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-            <div class="profile-image-wrapper">
-              <img src="{{ profile_image_path | relative_url }}" alt="{{ page.profile.image }}" class="profile-image-circular">
-            </div>
-          {% endif %}
-          <header class="post-header">
-            <h1 class="post-title">
-              {% if site.title == 'blank' %}
-                <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-                {{ site.last_name }}
-              {% else %}
-                {{ site.title }}
-              {% endif %}
-            </h1>
-            <p class="desc">{{ page.subtitle }}</p>
-          </header>
-          {% if page.social %}
-            <div class="profile-social-icons-vertical">
-              {% include social.liquid %}
-            </div>
-          {% endif %}
-        </div>
+{%- assign hero = page.hero -%}
+{%- assign socials = site.data.socials -%}
 
-        <!-- 右列：Biography -->
-        <div class="profile-right-column">
-          <article>
-            <div class="content-wrapper">{{ content }}</div>
-          </article>
-        </div>
-      </div>
-
-      <article>
-        <!-- News -->
-        {% if page.announcements and page.announcements.enabled %}
-          <hr style="margin-top: 2rem; margin-bottom: 2rem; border-top: 1px solid var(--global-divider-color);">
-          <h2>
-            <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
-          </h2>
-          {% include news.liquid limit=true %}
-        {% endif %}
-
-        <!-- Latest posts -->
-        {% if page.latest_posts and page.latest_posts.enabled %}
-          <h2>
-            <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
-          </h2>
-          {% include latest_posts.liquid %}
-        {% endif %}
-
-        <!-- Selected papers -->
-        {% if page.selected_papers %}
-          <div class="selected-publications-wrapper" id="selected-publications">
-            <hr style="margin-top: 2rem; margin-bottom: 2rem; border-top: 1px solid var(--global-divider-color);">
-            <h2>
-              <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected publications</a>
-            </h2>
-            {% include selected_papers.liquid %}
-            {% if site.data.socials.scholar_userid %}
-              <p style="margin-top: 1.5rem; margin-bottom: 0;">
-                <a
-                  href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style="color: var(--global-theme-color);"
-                >
-                  Find the full list on Google Scholar
-                </a>
-              </p>
-            {% endif %}
-          </div>
-        {% endif %}
-      </article>
-    </main>
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-name">
+  {%- if hero.image -%}
+    <img
+      class="hero__photo"
+      src="{{ hero.image | prepend: '/assets/img/' | relative_url }}"
+      alt="{{ hero.image_alt }}"
+      width="200"
+      height="200"
+      fetchpriority="high"
+    >
+  {%- endif -%}
+  <div class="hero__text">
+    <h1 class="hero__name" id="hero-name">{{ hero.name }}</h1>
+    <p class="hero__positioning">{{ hero.positioning }}</p>
+    <p class="hero__title">
+      {{ hero.title }} @
+      {% if hero.org_url -%}
+        <a class="hero__org" href="{{ hero.org_url }}">{{ hero.org }}</a>
+      {%- else -%}
+        {{- hero.org -}}
+      {%- endif %}
+    </p>
+    <p class="hero__intro">{{ hero.intro }}</p>
+    <ul class="hero__links" aria-label="Profiles and contact">
+      {%- if socials.cv_pdf -%}
+        <li>
+          <a class="link-button" href="{{ socials.cv_pdf | relative_url }}"><i class="fa-solid fa-file-lines" aria-hidden="true"></i>Résumé</a>
+        </li>
+      {%- endif -%}
+      {%- if socials.linkedin_username -%}
+        <li>
+          <a class="link-button" href="https://www.linkedin.com/in/{{ socials.linkedin_username }}"
+            ><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a
+          >
+        </li>
+      {%- endif -%}
+      {%- if socials.scholar_userid -%}
+        <li>
+          <a class="link-button" href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}"
+            ><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a
+          >
+        </li>
+      {%- endif -%}
+      {%- if socials.github_username -%}
+        <li>
+          <a class="link-button" href="https://github.com/{{ socials.github_username }}"
+            ><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a
+          >
+        </li>
+      {%- endif -%}
+      {%- if socials.email -%}
+        <li>
+          <a class="link-button" href="mailto:{{ socials.email | encode_email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+        </li>
+      {%- endif -%}
+    </ul>
   </div>
-</div>
+</section>
+
+<!-- About -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="section__header">
+    <h2 class="section__title" id="about-title">About</h2>
+  </div>
+  <div class="about">
+    <div class="about__body">{{ content }}</div>
+    <div class="about__aside">
+      {%- if page.interests -%}
+        <h3>Research interests</h3>
+        <ul>
+          {%- for interest in page.interests -%}
+            <li>{{ interest }}</li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+      <h3>Education</h3>
+      <ul>
+        {%- for edu in site.data.education -%}
+          <li>
+            {{ edu.degree }}, {{ edu.year }}
+            <span class="about__meta">{{ edu.school }}</span>
+            {%- if edu.advisor -%}
+              <span class="about__meta about__meta--sub">
+                Advisor:
+                {% if edu.advisor_url -%}
+                  <a href="{{ edu.advisor_url }}">{{ edu.advisor }}</a>
+                {%- else -%}
+                  {{- edu.advisor -}}
+                {%- endif %}
+              </span>
+            {%- endif -%}
+            {%- if edu.group -%}
+              <span class="about__meta about__meta--sub">
+                {%- if edu.group_url -%}
+                  <a href="{{ edu.group_url }}">{{ edu.group }}</a>
+                {%- else -%}
+                  {{ edu.group }}
+                {%- endif -%}
+              </span>
+            {%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Featured projects -->
+<section class="section" id="projects" aria-labelledby="projects-title">
+  <div class="section__header">
+    <h2 class="section__title" id="projects-title">Featured Projects</h2>
+  </div>
+  <ul class="projects-grid">
+    {%- for project in site.data.projects -%}
+      {% include site/project_card.liquid project=project %}
+    {%- endfor -%}
+  </ul>
+</section>
+
+<!-- Selected publications -->
+<section class="section" id="publications" aria-labelledby="publications-title">
+  <div class="section__header">
+    <h2 class="section__title" id="publications-title">Selected Publications</h2>
+    <a class="section__more" href="{{ '/publications/' | relative_url }}">All publications →</a>
+  </div>
+  {%- assign selected = site.data.publications | where: 'selected', true -%}
+  <ol class="pub-list">
+    {%- for pub in selected limit: page.selected_publications_limit -%}
+      {% include site/pub_entry.liquid pub=pub thumb=false %}
+    {%- endfor -%}
+  </ol>
+</section>
+
+<!-- Selected patents -->
+{%- assign selected_patents = site.data.patents | where: 'selected', true -%}
+{%- if selected_patents.size > 0 -%}
+  <section class="section" id="patents" aria-labelledby="patents-title">
+    <div class="section__header">
+      <h2 class="section__title" id="patents-title">Selected Patents</h2>
+      <a class="section__more" href="{{ '/patents/' | relative_url }}">All Patents →</a>
+    </div>
+    <ol class="pub-list">
+      {%- for patent in selected_patents -%}
+        {% include site/patent_entry.liquid family=patent %}
+      {%- endfor -%}
+    </ol>
+  </section>
+{%- endif -%}
+
+<!-- News -->
+{%- if site.news != blank -%}
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="section__header">
+      <h2 class="section__title" id="news-title">News</h2>
+    </div>
+    {% include news.liquid limit=page.news_limit %}
+  </section>
+{%- endif -%}
+
+<!-- Visitor map (below News, above the footer) -->
+{% include site/visitor_map.liquid %}

@@ -1,0 +1,32 @@
+{%- comment -%}
+  MapMyVisitors widget (home page only).
+  - Production builds (JEKYLL_ENV=production, used by the GitHub Actions deploy)
+    emit the widget; the tracking script is injected only when the page is served
+    from the production host, so local previews and test builds never count a visit.
+  - Development builds (local `jekyll serve`) show a layout placeholder instead.
+{%- endcomment -%}
+{%- assign mmv_src = 'https://mapmyvisitors.com/map.js?cl=bac6d2&w=300&t=n&d=ygyhAi8KvmKdQRqSQ109eANyTsZKHX45K4MJPNjzMus&co=f3f5f7&ct=333333&cmo=34699a&cmn=d97757' -%}
+{%- assign mmv_host = 'yuqianhu09.github.io' -%}
+{%- if jekyll.environment == 'production' -%}
+  <section class="visitors" id="visitors" aria-labelledby="visitors-title" hidden>
+    <h2 class="visitors__label" id="visitors-title">Visitors</h2>
+    <div class="visitors__map" id="visitors-map"></div>
+  </section>
+  <script>
+    (function () {
+      if (window.location.hostname !== '{{ mmv_host }}' || window.location.pathname !== "{{ '/' | relative_url }}") return;
+      var section = document.getElementById('visitors');
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.id = 'mapmyvisitors';
+      s.src = '{{ mmv_src }}';
+      document.getElementById('visitors-map').appendChild(s);
+      section.hidden = false;
+    })();
+  </script>
+{%- else -%}
+  <section class="visitors" id="visitors" aria-labelledby="visitors-title">
+    <h2 class="visitors__label" id="visitors-title">Visitors</h2>
+    <div class="visitors__map visitors__map--placeholder">Visitor map appears on the live site only</div>
+  </section>
+{%- endif -%}

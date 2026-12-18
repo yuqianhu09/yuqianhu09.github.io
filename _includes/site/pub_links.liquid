@@ -1,0 +1,33 @@
+{%- comment -%} Link row for a publication. Param: pub {%- endcomment -%}
+{%- assign l = include.pub.links -%}
+{%- if l -%}
+  <ul class="inline-links" aria-label="Links for {{ include.pub.title | escape }}">
+    {%- if l.pdf %}
+      <li><a href="{{ l.pdf }}">PDF</a></li>
+    {% endif -%}
+    {%- if l.doi %}
+      <li><a href="https://doi.org/{{ l.doi }}">DOI</a></li>
+    {% endif -%}
+    {%- if l.arxiv %}
+      <li><a href="https://arxiv.org/abs/{{ l.arxiv }}">arXiv</a></li>
+    {% endif -%}
+    {%- if l.openreview %}
+      <li><a href="{{ l.openreview }}">OpenReview</a></li>
+    {% endif -%}
+    {%- if l.code %}
+      <li><a href="{{ l.code }}">Code</a></li>
+    {% endif -%}
+    {%- if l.dataset %}
+      <li><a href="{{ l.dataset }}">Dataset</a></li>
+    {% endif -%}
+    {%- if l.project %}
+      <li><a href="{{ l.project }}">Project page</a></li>
+    {% endif -%}
+    {%- if l.patent %}
+      <li><a href="{{ l.patent }}">Google Patents</a></li>
+    {% endif -%}
+    {%- if l.handle %}
+      <li><a href="{{ l.handle }}">Repository</a></li>
+    {% endif -%}
+  </ul>
+{%- endif -%}
