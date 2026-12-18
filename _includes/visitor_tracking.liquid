@@ -1,0 +1,8 @@
+{%- comment -%}
+  Visitor tracking (MapMyVisitors) consent script. Emitted only in production builds
+  (JEKYLL_ENV=production). The script itself runs only on the production host; see
+  _scripts/visitor-tracking.js.
+{%- endcomment -%}
+{%- if jekyll.environment == 'production' -%}
+  <script src="{{ '/assets/js/visitor-tracking.js' | relative_url }}"></script>
+{%- endif -%}

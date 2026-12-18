@@ -1,0 +1,9 @@
+{%- comment -%}
+  Hidden MapMyVisitors container (home page, production builds only).
+  The widget script is injected by assets/js/visitor-tracking.js after the visitor
+  accepts, on the production host only. The container is off-screen and
+  visibility-hidden: nothing is displayed and it takes no space.
+{%- endcomment -%}
+{%- if jekyll.environment == 'production' -%}
+  <div class="visitor-tracker" id="visitors-map" aria-hidden="true"></div>
+{%- endif -%}

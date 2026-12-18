@@ -1148,6 +1148,24 @@ a.hero__org {
   margin-bottom: 0.4rem;
 }
 
+// ---------------------------------------------------------------------------
+// Hidden MapMyVisitors container: the widget runs but is never displayed —
+// off-screen, out of normal flow (no blank space), not focusable or announced.
+// ---------------------------------------------------------------------------
+
+.visitor-tracker {
+  position: absolute;
+  top: 0;
+  left: -10000px;
+  width: 300px;
+  visibility: hidden;
+  pointer-events: none;
+
+  * {
+    visibility: hidden !important;
+  }
+}
+
 // Subtle award label on a publication entry
 .pub__award {
   display: inline-block;
