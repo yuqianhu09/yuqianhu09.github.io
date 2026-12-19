@@ -89,6 +89,11 @@ p {
   margin-top: 0;
   margin-bottom: 1rem;
 }
+address {
+  margin-bottom: 1rem;
+  font-style: normal;
+  line-height: inherit;
+}
 dl,
 ol,
 ul {
