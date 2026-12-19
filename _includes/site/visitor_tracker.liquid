@@ -1,9 +1,16 @@
 {%- comment -%}
-  Hidden MapMyVisitors container (home page, production builds only).
-  The widget script is injected by assets/js/visitor-tracking.js after the visitor
-  accepts, on the production host only. The container is off-screen and
-  visibility-hidden: nothing is displayed and it takes no space.
+  MapMyVisitors (home page, production builds only), using the original embed tag.
+  It is kept inert (type="text/plain") and is activated by assets/js/visitor-tracking.js
+  only after the visitor opts in on the Privacy Notice page, as MapMyVisitors' terms
+  require consent before loading. The container is off-screen and visibility-hidden:
+  the map and counter are not displayed and take no space.
 {%- endcomment -%}
 {%- if jekyll.environment == 'production' -%}
-  <div class="visitor-tracker" id="visitors-map" aria-hidden="true"></div>
+  <div class="visitor-tracker" id="visitors-map" aria-hidden="true">
+    <script
+      type="text/plain"
+      id="mapmyvisitors"
+      data-src="https://mapmyvisitors.com/map.js?cl=bac6d2&w=300&t=n&d=ygyhAi8KvmKdQRqSQ109eANyTsZKHX45K4MJPNjzMus&co=f3f5f7&ct=333333&cmo=34699a&cmn=d97757"
+    ></script>
+  </div>
 {%- endif -%}
